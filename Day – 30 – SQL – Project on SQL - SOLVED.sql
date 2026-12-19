@@ -4,6 +4,7 @@ CREATE DATABASE OnlineBookstore;
 -- Switch to the database
 \c OnlineBookstore;
 
+
 -- Create Tables
 DROP TABLE IF EXISTS Books;
 CREATE TABLE Books (
@@ -15,6 +16,7 @@ CREATE TABLE Books (
     Price NUMERIC(10, 2),
     Stock INT
 );
+
 DROP TABLE IF EXISTS customers;
 CREATE TABLE Customers (
     Customer_ID SERIAL PRIMARY KEY,
@@ -33,6 +35,7 @@ CREATE TABLE Orders (
     Quantity INT,
     Total_Amount NUMERIC(10, 2)
 );
+
 
 SELECT * FROM Books;
 SELECT * FROM Customers;
