@@ -4,7 +4,6 @@ CREATE DATABASE OnlineBookstore;
 -- Switch to the database
 \c OnlineBookstore;
 
-
 -- Create Tables
 DROP TABLE IF EXISTS Books;
 CREATE TABLE Books (
