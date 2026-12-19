@@ -195,6 +195,10 @@ GROUP BY b.book_id ORDER BY b.book_id;
 
 *.sql linguist-detectable=true
 
+git add .gitattributes
+git commit -m "Enable SQL language detection"
+git push
+
 
 
 
