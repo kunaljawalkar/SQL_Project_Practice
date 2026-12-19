@@ -193,17 +193,5 @@ FROM books b
 LEFT JOIN orders o ON b.book_id=o.book_id
 GROUP BY b.book_id ORDER BY b.book_id;
 
-*.sql linguist-detectable=true
-
-git add .gitattributes
-git commit -m "Enable SQL language detection"
-git push
-
-
-
-
-
-
-
 
 
